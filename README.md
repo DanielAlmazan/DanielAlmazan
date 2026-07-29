@@ -29,6 +29,15 @@ struct Education {
     let mainSkills: [String: [String]]
 }
 
+struct WorkExperience {
+    let company: String
+    let role: String
+    let startDate: Date
+    let endDate: Date?
+    let focus: String
+    let technologies: [String]
+}
+
 struct Dev {
     let name: String
     let middleName: String?
@@ -36,6 +45,7 @@ struct Dev {
     let birthdate: Date
     var location: String
     var education: [Education]?
+    var workExperience: [WorkExperience]?
     var softSkills: [String]?
 }
 ```
@@ -80,6 +90,16 @@ var danielAlmazan = Dev(
             ]
         ),
     ],
+    workExperience: [
+        WorkExperience(
+            company: "Square1",
+            role: "Mobile Developer",
+            startDate: Date(timeIntervalSince1970: 1740960000), // March 3, 2025
+            endDate: Date(timeIntervalSince1970: 1779667200), // May 25, 2026
+            focus: "Cross-platform development with occasional native iOS and Android work",
+            technologies: ["Flutter", "Dart", "Swift", "UIKit", "Kotlin", "Android Activities"]
+        ),
+    ],
     softSkills: nil
 )
 
@@ -102,26 +122,30 @@ print(danielAlmazan)
 I'm Daniel Enrique Almazán Sellés. I studied **Multiplatform & Web Application Development** Higher Degrees
 (*EQF Level 5*) at IES San Vicente in Alicante, Spain.
 
-
-## My goals
-
-1. Enhance my skills in Swift, UIKit, and SwiftUI
-2. Finishing 700 hours of 'Workplace Training' in your company 😉 (from September 2024 to approx. February 2025)
-
-By February 2025 I'll be looking for a job as a junior developer to start my professional career.
-I'm interested in iOS native development, but I'm open to other technologies and platforms.
+From March 2025 to May 2026, I worked as a **Mobile Developer at Square1**, mainly building apps with Flutter
+and occasionally working on native iOS and Android codebases using Swift, UIKit, Kotlin, and Android Activities.
 
 
-## Skills reached during my studies
+## What I'm working towards
 
-- **JavaScript & TypeScript:** Node.js, NestJS, Angular17, Ionic
-- **Android:** Kotlin Activity Views
+1. Finish developing and publish **Movsy**. Its repository is private, but feel free to ask me for access to the code.
+2. Keep building and improving **[MyMattress](https://mymattress.app/)**.
+
+I want to keep growing as a frontend developer, with a particular interest in native iOS development.
+
+
+## Technical skills
+
+- **Cross-platform mobile:** Flutter, Dart
+- **iOS:** Swift, UIKit
+- **Android:** Kotlin, Android Activities
+- **JavaScript & TypeScript:** Node.js, NestJS, Angular, Ionic
 - **C#:** OOP, WPF, Entity Framework
-- **Java:** OOP, JavaFX, threads concurrency, Hibernate, SpringBoot
+- **Java:** OOP, JavaFX, concurrency, Hibernate, Spring Boot
 - **PHP:** Symfony
 - **HTML/CSS:** HTML5, CSS3, SASS, Bootstrap
-- **DataBases:** Oracle SQL, PostgreSQL, MongoDB
-- **Others:** Odoo, Python3, Docker
+- **Databases:** Oracle SQL, PostgreSQL, MongoDB
+- **Others:** Odoo, Python 3, Docker
 
 ***
 
@@ -131,7 +155,11 @@ I'm interested in iOS native development, but I'm open to other technologies and
 - 📫 **[almazansellesdaniel@gmail.com](mailto:almazansellesdaniel@gmail.com)**
 - 📱 **[LinkedIn](https://www.linkedin.com/in/daniel-enrique-almazan-selles-26564715b/)** 
 
-## Available repositories
+## Selected projects
+
+- 🎬 **Movsy:** Movsy helps groups of friends decide what to watch with four swipe gestures that sort titles into Superhype, Watchlist, Watched, or Blacklist. It is built natively for iOS and Android with a Go backend, and I develop its iOS app.
+
+- 🛏️ **[MyMattress](https://mymattress.app/):** A web project I developed and published.
 
 - 📦 **[TaskLynx Docs](https://danielalmazan.github.io/home.html):** Documentation website for the final project of the second year of 
 MAD and WAD (the repositories will be private until the end of the course). It's a 'multi-subject' project that includes:
