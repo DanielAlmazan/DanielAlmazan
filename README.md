@@ -128,7 +128,7 @@ and occasionally working on native iOS and Android codebases using Swift, UIKit,
 
 ## What I'm working towards
 
-1. Finish developing and publish **Movsy**. Its repository is private, but feel free to ask me for access to the code.
+1. Keep building and improving **[Moovsi](https://moovsi.com/)**. Its repository is private, but feel free to ask me for access to the code.
 2. Keep building and improving **[MyMattress](https://mymattress.app/)**.
 
 I want to keep growing as a frontend developer, with a particular interest in native iOS development.
@@ -157,9 +157,15 @@ I want to keep growing as a frontend developer, with a particular interest in na
 
 ## Selected projects
 
-- 🎬 **Movsy:** Movsy helps groups of friends decide what to watch with four swipe gestures that sort titles into Superhype, Watchlist, Watched, or Blacklist. It is built natively for iOS and Android with a Go backend, and I develop its iOS app.
+- 🎬 **[Moovsi](https://moovsi.com/):** Moovsi helps groups of friends decide what to watch with four swipe gestures that sort titles into Superhype, Watchlist, Watched, or Blacklist. It is built natively for iOS and Android with a Go backend, and I develop its iOS app.
 
-- 🛏️ **[MyMattress](https://mymattress.app/):** A web project I developed and published.
+  <a href="https://apps.apple.com/app/id6828976838"><img src="res/app-store-badge.svg" alt="Download on the App Store" height="40"></a>
+  <a href="https://play.google.com/store/apps/details?id=app.movsy.android"><img src="res/google-play-badge.png" alt="Get it on Google Play" height="40"></a>
+
+- 🛏️ **[MyMattress](https://mymattress.app/):** Reminds you when to rotate or flip each mattress at home. I built it solo end to end: a Rust backend, an Angular web app, and native Android and iOS apps, with design by [Rayas Malas](https://www.linkedin.com/in/rayas-malas).
+
+  <a href="https://apps.apple.com/app/id6814293850"><img src="res/app-store-badge.svg" alt="Download on the App Store" height="40"></a>
+  <a href="https://play.google.com/store/apps/details?id=app.catdevs.mymattress"><img src="res/google-play-badge.png" alt="Get it on Google Play" height="40"></a>
 
 - 📦 **[TaskLynx Docs](https://danielalmazan.github.io/home.html):** Documentation website for the final project of the second year of 
 MAD and WAD (the repositories will be private until the end of the course). It's a 'multi-subject' project that includes:
